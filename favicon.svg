@@ -1,4 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="14" fill="#0f1c2e"/>
-  <text x="32" y="46" font-family="Georgia,serif" font-size="38" font-weight="700" text-anchor="middle" fill="#1a66de">S</text>
+  <g transform="translate(9, 15) scale(0.1917)">
+    <path d="M 100 20 Q 100 10 110 10 L 205 10 Q 215 10 215 20 L 215 118 L 100 118 Z" fill="none" stroke="#ffffff" stroke-width="13" stroke-linejoin="round"/>
+    <path d="M 78 118 L 237 118 L 222 142 Q 220 146 216 146 L 99 146 Q 95 146 93 142 Z" fill="none" stroke="#ffffff" stroke-width="13" stroke-linejoin="round"/>
+    <line x1="140" y1="132" x2="172" y2="132" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+    <rect x="20" y="38" width="62" height="118" rx="14" fill="none" stroke="#ffffff" stroke-width="13"/>
+    <line x1="42" y1="52" x2="60" y2="52" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+    <line x1="42" y1="144" x2="60" y2="144" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 8 92 C 8 118, 40 128, 68 118 C 82 113, 92 100, 100 88" fill="none" stroke="#1a66de" stroke-width="16" stroke-linecap="round"/>
+    <polygon points="86,68 116,84 90,104" fill="#1a66de"/>
+  </g>
 </svg>
