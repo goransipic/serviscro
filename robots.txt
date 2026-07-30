@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://goransipic.github.io/serviscro/sitemap.xml
+Sitemap: https://serviscro.folio-dizajn.hr/sitemap.xml
