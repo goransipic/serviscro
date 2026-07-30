@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://goransipic.github.io/serviscro/sitemap.xml
