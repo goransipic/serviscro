@@ -5,7 +5,7 @@
   --foreground: #0f1c2e;
   --secondary: #f0ede8;
   --border: rgba(15, 28, 46, 0.12);
-  --accent: #e85d26;
+  --accent: #1a66de;
   --accent-foreground: #ffffff;
   --muted-foreground: #6b6558;
   --font-body: 'DM Sans', system-ui, sans-serif;
@@ -568,7 +568,7 @@ a.contact__item-value:hover {
 .field select:focus,
 .field textarea:focus {
   outline: none;
-  box-shadow: 0 0 0 2px rgba(232, 93, 38, 0.3);
+  box-shadow: 0 0 0 2px rgba(26, 102, 222, 0.3);
 }
 
 @media (min-width: 768px) {
