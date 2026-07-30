@@ -8,8 +8,8 @@ const iconX = menuToggle.querySelector('.icon-x');
 function setMenuOpen(open) {
   mobileMenu.hidden = !open;
   menuToggle.setAttribute('aria-expanded', String(open));
-  iconMenu.hidden = open;
-  iconX.hidden = !open;
+  iconMenu.toggleAttribute('hidden', open);
+  iconX.toggleAttribute('hidden', !open);
 }
 
 menuToggle.addEventListener('click', () => {
